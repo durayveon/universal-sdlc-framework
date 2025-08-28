@@ -1,0 +1,32 @@
+{
+  "name": "@proj-airi/figma-integration-mcp",
+  "version": "1.0.0",
+  "description": "Figma integration MCP server for design system extraction and asset management",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx --watch src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0",
+    "axios": "^1.6.0",
+    "figma-api": "^1.11.0",
+    "sharp": "^0.33.0",
+    "svgo": "^3.0.0",
+    "css-tree": "^2.3.0",
+    "color-convert": "^2.0.1",
+    "design-tokens": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/color-convert": "^2.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "bin": {
+    "airi-figma-integration-mcp": "./dist/index.js"
+  }
+}

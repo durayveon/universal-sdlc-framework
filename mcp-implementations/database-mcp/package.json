@@ -1,0 +1,34 @@
+{
+  "name": "@proj-airi/database-mcp",
+  "version": "1.0.0",
+  "description": "Database MCP server for Airi",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx --watch src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0",
+    "sqlite3": "^5.1.0",
+    "pg": "^8.11.0",
+    "mysql2": "^3.6.0",
+    "mongodb": "^6.0.0",
+    "redis": "^4.6.0",
+    "sql-formatter": "^15.0.0",
+    "csv-writer": "^1.6.0",
+    "fast-csv": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/sqlite3": "^3.1.0",
+    "@types/pg": "^8.10.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "bin": {
+    "airi-database-mcp": "./dist/index.js"
+  }
+}
